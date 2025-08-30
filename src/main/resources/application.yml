@@ -1,0 +1,17 @@
+server:
+  port: 8090  # Порт, отличный от основного сервиса
+
+spring:
+  application:
+    name: currency-service
+  jackson:
+    default-property-inclusion: non_null
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
+    com.example.currency: DEBUG
